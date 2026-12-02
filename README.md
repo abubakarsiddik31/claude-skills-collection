@@ -343,6 +343,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **hyperframes** | HeyGen's agent-native HTML-to-video framework: CLI development loop with keyframes, capture, render, composition, and publishing skills | [Source](https://github.com/heygen-com/hyperframes) | [@heygen-com](https://github.com/heygen-com) |
 | **ruxi-skill** | Turn any book into a playable visual novel where you play an overlooked side character, every branch cited back to the source text, output as a single playable HTML file | [Source](https://github.com/swaylq/ruxi-skill) | [@swaylq](https://github.com/swaylq) |
 | **socialclaw** | Social media scheduling and publishing for AI agents across X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, and Pinterest via one workspace API key | [Source](https://github.com/ndesv21/socialclaw) | [@ndesv21](https://github.com/ndesv21) |
+| **i-hate-editing** | Local talking-head cuts via whisper.cpp + ffmpeg + craft rules (model never watches the pixels) | [Source](https://github.com/ranahaani/i-hate-editing) | [@ranahaani](https://github.com/ranahaani) |
 ---
 
 ## 🤝 Collaboration & Project Management
