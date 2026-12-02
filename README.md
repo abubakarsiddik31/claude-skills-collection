@@ -19,12 +19,12 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**320 skills** across **13 categories**:
+**321 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
 | 💻 Development & Code Tools | 115 |
-| 📣 Marketing & SEO | 28 |
+| 📣 Marketing & SEO | 29 |
 | 📝 Writing & Research | 24 |
 | 🤝 Collaboration & Project Management | 25 |
 | ⚙️ Utility & Automation | 41 |
@@ -410,6 +410,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **hook-audit** | Audit Meta video ad hooks by hook rate and hold rate and write a hook test plan | [Source](https://github.com/litvinas/meta-ads-creative-skills/tree/main/skills/hook-audit) | [@litvinas](https://github.com/litvinas) |
 | **competitor-ad-teardown** | Break down what a competitor runs, scales and tests on Meta ads and turn it into original creative briefs | [Source](https://github.com/litvinas/meta-ads-creative-skills/tree/main/skills/competitor-ad-teardown) | [@litvinas](https://github.com/litvinas) |
 | **email-marketing-bible** | Data-backed email marketing skill: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send-safety gates, compliance, and 19 industry playbooks | [Source](https://github.com/CosmoBlk/email-marketing-bible) | [@CosmoBlk](https://github.com/CosmoBlk) |
+| **llms-txt** | Generate and maintain llms.txt and optional llms-full.txt for a website | [Source](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/llms-txt) | [@akii-technologies-ltd](https://github.com/akii-technologies-ltd) |
 
 ---
 
