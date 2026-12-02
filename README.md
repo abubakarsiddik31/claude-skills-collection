@@ -19,22 +19,22 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**309 skills** across **13 categories**:
+**317 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
-| 💻 Development & Code Tools | 114 |
+| 💻 Development & Code Tools | 115 |
 | 📣 Marketing & SEO | 27 |
-| 📝 Writing & Research | 23 |
+| 📝 Writing & Research | 24 |
 | 🤝 Collaboration & Project Management | 25 |
-| ⚙️ Utility & Automation | 40 |
+| ⚙️ Utility & Automation | 41 |
 | 🔐 Security & Testing | 17 |
 | 📚 Learning & Knowledge | 16 |
-| 🎨 Creative & Design | 14 |
+| 🎨 Creative & Design | 15 |
 | 💼 Career & Job Search | 7 |
 | 🎥 Media & Content | 10 |
 | 🔬 Scientific & Research Tools | 6 |
-| 📊 Data & Analysis | 8 |
+| 📊 Data & Analysis | 9 |
 | 📄 Document Skills | 5 |
 
 ---
