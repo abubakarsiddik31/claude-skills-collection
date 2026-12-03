@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**320 skills** across **13 categories**:
+**321 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -32,7 +32,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 📚 Learning & Knowledge | 16 |
 | 🎨 Creative & Design | 15 |
 | 💼 Career & Job Search | 7 |
-| 🎥 Media & Content | 12 |
+| 🎥 Media & Content | 13 |
 | 🔬 Scientific & Research Tools | 6 |
 | 📊 Data & Analysis | 9 |
 | 📄 Document Skills | 5 |
@@ -345,6 +345,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **socialclaw** | Social media scheduling and publishing for AI agents across X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, and Pinterest via one workspace API key | [Source](https://github.com/ndesv21/socialclaw) | [@ndesv21](https://github.com/ndesv21) |
 | **i-hate-editing** | Local talking-head cuts via whisper.cpp + ffmpeg + craft rules (model never watches the pixels) | [Source](https://github.com/ranahaani/i-hate-editing) | [@ranahaani](https://github.com/ranahaani) |
 | **youtube-transcript (getyoutubetranscript)** | Fetch YouTube transcripts and browse YouTube search results, channels and playlists through the getyoutubetranscript.com API | [Source](https://github.com/tubeagentkit/youtube-transcript-skills) | [@tubeagentkit](https://github.com/tubeagentkit) |
+| **bulkpublish-ai-toolkit** | Official BulkPublish skills (using-bulkpublish, schedule-post, get-analytics, manage-inbox, and more) for drafting, scheduling, cross-posting, and measuring social posts on 15 platforms through the BulkPublish MCP server | [Source](https://github.com/azeemkafridi/bulkpublish-ai-toolkit) | [@azeemkafridi](https://github.com/azeemkafridi) |
 ---
 
 ## 🤝 Collaboration & Project Management
