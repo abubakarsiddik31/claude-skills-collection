@@ -260,6 +260,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **data** | Official Anthropic plugin for exploring data, writing SQL, statistical analysis, validation, and building dashboards and visualizations | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/data) | [@anthropics](https://github.com/anthropics) |
 | **finance** | Official Anthropic plugin for journal entries, reconciliation, variance analysis, financial statements, close management, and SOX testing | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/finance) | [@anthropics](https://github.com/anthropics) |
 | **fxmacrodata** | Official macro releases, central bank decisions, release calendars and FX rates for 22 currencies through the FXMacroData MCP server, with publication times and source links; USD data works without an API key | [Source](https://github.com/fxmacrodata/claude-plugin-fxmacrodata/tree/main/skills/fxmacrodata) | [@fxmacrodata](https://github.com/fxmacrodata) |
+| **oursmeme** | Query BNB Chain testnet BTC, ETH, and gold perpetual markets with 0-fee or low-fee mode options and build unsigned calldata via the OursMeme MCP server; read-only tools work without an API key | [Source](https://github.com/muranwirebaugh-cmyk/oursmeme-agent-skills/tree/main/skills/oursmeme) | [@muranwirebaugh-cmyk](https://github.com/muranwirebaugh-cmyk) |
 
 ---
 
