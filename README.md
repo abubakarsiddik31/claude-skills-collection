@@ -412,6 +412,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **email-marketing-bible** | Data-backed email marketing skill: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send-safety gates, compliance, and 19 industry playbooks | [Source](https://github.com/CosmoBlk/email-marketing-bible) | [@CosmoBlk](https://github.com/CosmoBlk) |
 
 ---
+| **reddit-rules-first** | Post to Reddit the way communities accept it: read each subreddit's rules first, one fresh post per community, disclose affiliation, and check whether posts stayed up | [Source](https://github.com/amflimited/threadfox-lite/tree/main/skills/reddit-rules-first) |
 
 ## 💼 Career & Job Search
 
