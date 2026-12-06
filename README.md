@@ -123,6 +123,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **emil-design-eng** | Emil Kowalski's design-engineering philosophy: UI polish, component design, animation decisions, and the invisible details that make software feel great | [Source](https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng) | [@emilkowalski](https://github.com/emilkowalski) |
 | **design** | Official Anthropic plugin for design critique, design handoff, design systems, accessibility review, user research, and UX copy | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/design) | [@anthropics](https://github.com/anthropics) |
 | **design-reference** | Answer type scale, spacing and palette questions with values measured off real websites in the A1 gallery, through the A1 MCP server (free account) | [Source](https://github.com/a1-gallery/a1-mcp/tree/main/skills/design-reference) | [@a1-gallery](https://github.com/a1-gallery) |
+| **cinematic-ui** | Plans a website like a film: casts a director, writes a shot list per section, builds on a scroll-driven kit and screens the rendered frames | [Source](https://github.com/akseolabs-seo/cinematic-ui) | [@akseolabs-seo](https://github.com/akseolabs-seo) |
 
 ---
 
@@ -410,6 +411,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **hook-audit** | Audit Meta video ad hooks by hook rate and hold rate and write a hook test plan | [Source](https://github.com/litvinas/meta-ads-creative-skills/tree/main/skills/hook-audit) | [@litvinas](https://github.com/litvinas) |
 | **competitor-ad-teardown** | Break down what a competitor runs, scales and tests on Meta ads and turn it into original creative briefs | [Source](https://github.com/litvinas/meta-ads-creative-skills/tree/main/skills/competitor-ad-teardown) | [@litvinas](https://github.com/litvinas) |
 | **email-marketing-bible** | Data-backed email marketing skill: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send-safety gates, compliance, and 19 industry playbooks | [Source](https://github.com/CosmoBlk/email-marketing-bible) | [@CosmoBlk](https://github.com/CosmoBlk) |
+| **seo-coach** | Teaches beginners SEO on their own website one verified step at a time, checking changes against Search Console data | [Source](https://github.com/akseolabs-seo/seo-coach) | [@akseolabs-seo](https://github.com/akseolabs-seo) |
 
 ---
 
