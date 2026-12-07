@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**320 skills** across **13 categories**:
+**321 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -28,7 +28,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 📝 Writing & Research | 24 |
 | 🤝 Collaboration & Project Management | 25 |
 | ⚙️ Utility & Automation | 41 |
-| 🔐 Security & Testing | 17 |
+| 🔐 Security & Testing | 18 |
 | 📚 Learning & Knowledge | 16 |
 | 🎨 Creative & Design | 15 |
 | 💼 Career & Job Search | 7 |
@@ -448,6 +448,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **security-hardening** | Portable defensive security workflow covering secure design and review, OWASP, MCP security, prompt injection, incident response, and hardening | [Source](https://github.com/imnotStealthy/security-hardening) | [@imnotStealthy](https://github.com/imnotStealthy) |
 | **gha-security-review** | Sentry team skill that audits GitHub Actions workflows for exploitable vulnerabilities | [Source](https://github.com/getsentry/skills/tree/main/skills/gha-security-review) | [@getsentry](https://github.com/getsentry) |
 | **skill-scanner** | Sentry team skill that scans agent skills for security issues before you install them | [Source](https://github.com/getsentry/skills/tree/main/skills/skill-scanner) | [@getsentry](https://github.com/getsentry) |
+| **mcp-tool-guard** | Offline zero-dependency security scanner, SARIF GitHub Action, and Agent Skill that audits MCP server configs and tool schemas for unpinned runners, leaked credentials, prompt injection, and SHA-256 description drift | [Source](https://github.com/khoap1220-hue/mcp-tool-guard) | [@khoap1220-hue](https://github.com/khoap1220-hue) |
 
 ---
 
