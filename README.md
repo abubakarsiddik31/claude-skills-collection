@@ -304,6 +304,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **no-ai-slop** | Edits drafts into sharper, more human writing while preserving the writer's personal voice, removing 20+ patterns of AI slop | [Source](https://github.com/petergyang/no-ai-slop/tree/main/skills/no-ai-slop) | [@petergyang](https://github.com/petergyang) |
 | **doc-coauthoring** | Official Anthropic workflow for co-authoring docs, proposals, and specs by transferring context, refining, and testing with fresh readers | [Source](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) | [@anthropics](https://github.com/anthropics) |
 | **SearchPlus** | Deep web research through refutation searches and primary-source checks, with unverified points labeled | [Source](https://github.com/Explor3Universe/SearchPlus) | [@Explor3Universe](https://github.com/Explor3Universe) |
+| **humanize** | Rewrites AI-sounding text in English, Spanish and Simplified Chinese and keeps every fact, number and name; based on Wikipedia's "Signs of AI writing" | [Source](https://github.com/nudarofficial/humanize) | [@nudarofficial](https://github.com/nudarofficial) |
 
 ---
 
