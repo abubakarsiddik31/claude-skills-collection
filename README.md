@@ -19,13 +19,13 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**320 skills** across **13 categories**:
+**321 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
 | 💻 Development & Code Tools | 115 |
 | 📣 Marketing & SEO | 28 |
-| 📝 Writing & Research | 24 |
+| 📝 Writing & Research | 25 |
 | 🤝 Collaboration & Project Management | 25 |
 | ⚙️ Utility & Automation | 41 |
 | 🔐 Security & Testing | 17 |
@@ -304,6 +304,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **no-ai-slop** | Edits drafts into sharper, more human writing while preserving the writer's personal voice, removing 20+ patterns of AI slop | [Source](https://github.com/petergyang/no-ai-slop/tree/main/skills/no-ai-slop) | [@petergyang](https://github.com/petergyang) |
 | **doc-coauthoring** | Official Anthropic workflow for co-authoring docs, proposals, and specs by transferring context, refining, and testing with fresh readers | [Source](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) | [@anthropics](https://github.com/anthropics) |
 | **SearchPlus** | Deep web research through refutation searches and primary-source checks, with unverified points labeled | [Source](https://github.com/Explor3Universe/SearchPlus) | [@Explor3Universe](https://github.com/Explor3Universe) |
+| **humanpen** | Rewrites .docx/.pptx files in place (whole document or only AI-report-flagged passages, incl. Arabic) while preserving formatting, tables, citations, and formulas | [Source](https://github.com/humanpen/humanpen-skill) | [@humanpen](https://github.com/humanpen) |
 
 ---
 
