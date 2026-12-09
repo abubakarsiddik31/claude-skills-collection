@@ -410,6 +410,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **hook-audit** | Audit Meta video ad hooks by hook rate and hold rate and write a hook test plan | [Source](https://github.com/litvinas/meta-ads-creative-skills/tree/main/skills/hook-audit) | [@litvinas](https://github.com/litvinas) |
 | **competitor-ad-teardown** | Break down what a competitor runs, scales and tests on Meta ads and turn it into original creative briefs | [Source](https://github.com/litvinas/meta-ads-creative-skills/tree/main/skills/competitor-ad-teardown) | [@litvinas](https://github.com/litvinas) |
 | **email-marketing-bible** | Data-backed email marketing skill: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send-safety gates, compliance, and 19 industry playbooks | [Source](https://github.com/CosmoBlk/email-marketing-bible) | [@CosmoBlk](https://github.com/CosmoBlk) |
+| **openshortform** | Short-form video intelligence for TikTok, Instagram Reels and YouTube Shorts: a free account audit (no API key) plus 17 skills for niche breakouts, trend radar, hook banks, sound scouting, creator/video teardowns, scripts and Meta Ad Library watch (via Virlo MCP/API) | [Source](https://github.com/Virlo-AI/openshortform) | [@Virlo-AI](https://github.com/Virlo-AI) |
 
 ---
 
