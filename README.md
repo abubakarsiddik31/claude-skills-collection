@@ -19,11 +19,11 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**320 skills** across **13 categories**:
+**321 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
-| 💻 Development & Code Tools | 115 |
+| 💻 Development & Code Tools | 116 |
 | 📣 Marketing & SEO | 28 |
 | 📝 Writing & Research | 24 |
 | 🤝 Collaboration & Project Management | 25 |
@@ -245,6 +245,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **redis-agent-skills** | Official Redis collection of agent skills for building with Redis | [Source](https://github.com/redis/agent-skills) | [@redis](https://github.com/redis) |
 | **datadog-agent-skills** | Official Datadog skills for APM, logs, monitors, RUM, agent installs, cloud integrations, and security | [Source](https://github.com/datadog-labs/agent-skills) | [@datadog-labs](https://github.com/datadog-labs) |
 | **skillkeel-starter** | Eight repo-chore skills (commit-message, pr-description, changelog, readme-refresh, claude-md-init, dependency-audit, secret-audit, test-gap-finder), each shipped with an eval fixture, graders and the transcript of a real run, rerun on every Claude Code release; the same plugin carries the guard-bash and secret-scan hooks. MIT | [Source](https://github.com/skillkeel/skillkeel-starter/tree/main/skills) | [@skillkeel](https://github.com/skillkeel) |
+| **logbrew** | Official LogBrew plugin with 4 skills that add error tracking to an app, debug a production error from its stack trace and logs, check a release after a deploy, and read product analytics | [Source](https://github.com/LogBrewCo/observability) | [@LogBrewCo](https://github.com/LogBrewCo) |
 ---
 
 ## 📊 Data & Analysis
