@@ -123,6 +123,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **emil-design-eng** | Emil Kowalski's design-engineering philosophy: UI polish, component design, animation decisions, and the invisible details that make software feel great | [Source](https://github.com/emilkowalski/skills/tree/main/skills/emil-design-eng) | [@emilkowalski](https://github.com/emilkowalski) |
 | **design** | Official Anthropic plugin for design critique, design handoff, design systems, accessibility review, user research, and UX copy | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/design) | [@anthropics](https://github.com/anthropics) |
 | **design-reference** | Answer type scale, spacing and palette questions with values measured off real websites in the A1 gallery, through the A1 MCP server (free account) | [Source](https://github.com/a1-gallery/a1-mcp/tree/main/skills/design-reference) | [@a1-gallery](https://github.com/a1-gallery) |
+| **archlux** | Clean-room MIT architectural design, single-swatch CPU PBR (G18), video-to-layout DXF, 5-layer MEP, Blender 5.2 Cycles rendering, and offline WebGL2 VR skill enforced by 18 exit-1 CLI gates | [Source](https://github.com/JakeBilu/archlux) | [@JakeBilu](https://github.com/JakeBilu) |
 
 ---
 
