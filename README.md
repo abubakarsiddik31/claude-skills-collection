@@ -345,6 +345,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **socialclaw** | Social media scheduling and publishing for AI agents across X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, and Pinterest via one workspace API key | [Source](https://github.com/ndesv21/socialclaw) | [@ndesv21](https://github.com/ndesv21) |
 | **i-hate-editing** | Local talking-head cuts via whisper.cpp + ffmpeg + craft rules (model never watches the pixels) | [Source](https://github.com/ranahaani/i-hate-editing) | [@ranahaani](https://github.com/ranahaani) |
 | **youtube-transcript (getyoutubetranscript)** | Fetch YouTube transcripts and browse YouTube search results, channels and playlists through the getyoutubetranscript.com API | [Source](https://github.com/tubeagentkit/youtube-transcript-skills) | [@tubeagentkit](https://github.com/tubeagentkit) |
+| **linkdigest** | Read Xiaohongshu (RedNote), Douyin, TikTok, YouTube and X links as transcript, on-screen text and image text through the LinkDigest MCP server (paid API, 5 free credits on sign-up) | [Source](https://github.com/jcaiagent7143-ui/linkdigest-mcp/tree/main/skills/linkdigest) | [@jcaiagent7143-ui](https://github.com/jcaiagent7143-ui) |
 ---
 
 ## 🤝 Collaboration & Project Management
