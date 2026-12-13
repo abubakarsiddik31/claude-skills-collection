@@ -496,6 +496,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **legal** | Official Anthropic plugin for contract review, NDA triage, compliance checks, legal risk assessment, and meeting briefings | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal) | [@anthropics](https://github.com/anthropics) |
 | **enterprise-search** | Official Anthropic plugin for searching across company tools and synthesizing knowledge into digests | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/enterprise-search) | [@anthropics](https://github.com/anthropics) |
 | **small-business** | Official Anthropic plugin for small-business operations: invoicing, cash flow, payroll prep, proposals, lead follow-up, and tax organization | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business) | [@anthropics](https://github.com/anthropics) |
+| **business-agent-skills** | 50 MIT-licensed SKILL.md workflows for inbox triage, finance, sales, ops, HR, content, and founder tasks, with real operational edge-case checks and human approval gates before external actions | [Source](https://github.com/incredible-one/business-agent-skills) | [@incredible-one](https://github.com/incredible-one) |
 ---
 
 ## Getting Started
