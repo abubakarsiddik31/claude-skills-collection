@@ -273,6 +273,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **phylo-from-buscos** | Phylogenomic workflows from genome assemblies using BUSCO single-copy orthologs | [Source](https://github.com/brunoasm/my_claude_skills) | [@brunoasm](https://github.com/brunoasm) |
 | **claude-mountaineering-skills** | Mountain route research aggregating 10+ sources including weather, avalanche forecasts, and hazard analysis | [Source](https://github.com/dreamiurg/claude-mountaineering-skills) | [@dreamiurg](https://github.com/dreamiurg) |
 | **bio-research** | Official Anthropic plugin for life-science research: single-cell RNA QC, scvi-tools, Nextflow pipelines, and instrument data conversion | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/bio-research) | [@anthropics](https://github.com/anthropics) |
+| **health-vietnam** | 5 clinical & nutrition Agent Skills (lab-result interpretation, WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, maternal wellness) backed by a zero-auth Remote MCP server and 15-language reference directory | [Source](https://github.com/healthvietnam/healthvietnam.com/tree/main/skills) | [@healthvietnam](https://github.com/healthvietnam) |
 
 ---
 
