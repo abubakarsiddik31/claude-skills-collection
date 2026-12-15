@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**320 skills** across **13 categories**:
+**323 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -34,7 +34,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 💼 Career & Job Search | 7 |
 | 🎥 Media & Content | 12 |
 | 🔬 Scientific & Research Tools | 6 |
-| 📊 Data & Analysis | 9 |
+| 📊 Data & Analysis | 12 |
 | 📄 Document Skills | 5 |
 
 ---
@@ -260,6 +260,9 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **data** | Official Anthropic plugin for exploring data, writing SQL, statistical analysis, validation, and building dashboards and visualizations | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/data) | [@anthropics](https://github.com/anthropics) |
 | **finance** | Official Anthropic plugin for journal entries, reconciliation, variance analysis, financial statements, close management, and SOX testing | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/finance) | [@anthropics](https://github.com/anthropics) |
 | **fxmacrodata** | Official macro releases, central bank decisions, release calendars and FX rates for 22 currencies through the FXMacroData MCP server, with publication times and source links; USD data works without an API key | [Source](https://github.com/fxmacrodata/claude-plugin-fxmacrodata/tree/main/skills/fxmacrodata) | [@fxmacrodata](https://github.com/fxmacrodata) |
+| **dextrading-copy-trading** | Build copy groups of proven Solana, BNB Chain and Base wallets that buy only when several agree, check any wallet's report card and see what smart money buys now, through DexTrading's free read-only MCP server | [Source](https://github.com/DexTradingApp/dextrading-skills/tree/main/skills/dextrading-copy-trading) | [@DexTradingApp](https://github.com/DexTradingApp) |
+| **dextrading-perps-copy-trading** | Copy one Hyperliquid or Aster futures trader, or a group that holds a position only while enough of them agree, read from DexTrading's live pages | [Source](https://github.com/DexTradingApp/dextrading-skills/tree/main/skills/dextrading-perps-copy-trading) | [@DexTradingApp](https://github.com/DexTradingApp) |
+| **dextrading-solana-narratives** | Which narratives lead Solana's trending coins, new coins in the trenches and the story behind any coin, from DexTrading's dated pages | [Source](https://github.com/DexTradingApp/dextrading-skills/tree/main/skills/dextrading-solana-narratives) | [@DexTradingApp](https://github.com/DexTradingApp) |
 
 ---
 
