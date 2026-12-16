@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**333 skills** across **13 categories**:
+**334 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -34,7 +34,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 💼 Career & Job Search | 7 |
 | 🎥 Media & Content | 16 |
 | 🔬 Scientific & Research Tools | 6 |
-| 📊 Data & Analysis | 12 |
+| 📊 Data & Analysis | 13 |
 | 📄 Document Skills | 5 |
 
 ---
@@ -265,6 +265,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **chord-charts** | Draw candlestick price charts (SVG) with volume for EVM and Solana tokens from Chord's DEX trade data, with no API key | [Source](https://github.com/tuantqse90/moltnode-mcp/tree/main/skills/chord-charts) | [@tuantqse90](https://github.com/tuantqse90) |
 | **datacircle** | Find the best GTM APIs. Download every plan on Datacircle as one file. Give your AI our skill file, datacircle.dev/SKILL.md, to query the file. | [Source](https://github.com/waynehamadi/datacircle/tree/main/skills/datacircle) | [@waynehamadi](https://github.com/waynehamadi) |
 | **0xArchive Backtest** | Turns trading ideas or Pine Script into Python strategies, then backtests them on Hyperliquid perpetuals | [Source](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) | [@0xArchiveIO](https://github.com/0xArchiveIO) |
+| **chordsi** | 64 skills for crypto and market data through the Chord API: token safety checks, holders, charts, smart money, wallet PnL, approval, signature and scam checks, market calendar and odds, DeFi yields, and swaps prepared as unsigned transactions that the user's own wallet signs. Also a Claude Code plugin marketplace (one plugin per category). Free monthly allowance, then paid per call; trade skills are free. MIT | [Source](https://github.com/tuantqse90/chordsi) | [@tuantqse90](https://github.com/tuantqse90) |
 
 ---
 
