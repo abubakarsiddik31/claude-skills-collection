@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**327 skills** across **13 categories**:
+**328 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -32,7 +32,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 📚 Learning & Knowledge | 16 |
 | 🎨 Creative & Design | 15 |
 | 💼 Career & Job Search | 7 |
-| 🎥 Media & Content | 13 |
+| 🎥 Media & Content | 14 |
 | 🔬 Scientific & Research Tools | 6 |
 | 📊 Data & Analysis | 12 |
 | 📄 Document Skills | 5 |
@@ -351,6 +351,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **i-hate-editing** | Local talking-head cuts via whisper.cpp + ffmpeg + craft rules (model never watches the pixels) | [Source](https://github.com/ranahaani/i-hate-editing) | [@ranahaani](https://github.com/ranahaani) |
 | **youtube-transcript (getyoutubetranscript)** | Fetch YouTube transcripts and browse YouTube search results, channels and playlists through the getyoutubetranscript.com API | [Source](https://github.com/tubeagentkit/youtube-transcript-skills) | [@tubeagentkit](https://github.com/tubeagentkit) |
 | **bulkpublish-ai-toolkit** | Official BulkPublish skills (using-bulkpublish, schedule-post, get-analytics, manage-inbox, and more) for drafting, scheduling, cross-posting, and measuring social posts on 15 platforms through the BulkPublish MCP server | [Source](https://github.com/azeemkafridi/bulkpublish-ai-toolkit) | [@azeemkafridi](https://github.com/azeemkafridi) |
+| **imagera** | 37 skills for generating and editing images, video, voice and music through Imagera's remote MCP server (OAuth): product listing sets, ad variations, character IDs, storyboards to shots and more; paid service | [Source](https://github.com/alexadams6ix/imagera-skills) | [@alexadams6ix](https://github.com/alexadams6ix) |
 ---
 
 ## 🤝 Collaboration & Project Management
