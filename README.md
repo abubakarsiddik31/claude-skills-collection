@@ -421,6 +421,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **adlicio-mcp** | Customer research from public comments and reviews (Reddit, Amazon, YouTube, TikTok, Trustpilot and more) through the Adlicio MCP server, sorted into pain points, objections and ad angles with linked quotes. Needs an Adlicio account | [Source](https://github.com/daniel-ddtech/commentscraper-cli/tree/main/skills/adlicio-mcp) | [@daniel-ddtech](https://github.com/daniel-ddtech) |
 
 ---
+| **reddit-rules-first** | Post to Reddit the way communities accept it: read each subreddit's rules first, one fresh post per community, disclose affiliation, and check whether posts stayed up | [Source](https://github.com/amflimited/threadfox-lite/tree/main/skills/reddit-rules-first) |
 
 ## 💼 Career & Job Search
 
