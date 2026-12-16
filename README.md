@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**328 skills** across **13 categories**:
+**329 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -32,7 +32,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 📚 Learning & Knowledge | 16 |
 | 🎨 Creative & Design | 15 |
 | 💼 Career & Job Search | 7 |
-| 🎥 Media & Content | 14 |
+| 🎥 Media & Content | 15 |
 | 🔬 Scientific & Research Tools | 6 |
 | 📊 Data & Analysis | 12 |
 | 📄 Document Skills | 5 |
@@ -352,6 +352,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **youtube-transcript (getyoutubetranscript)** | Fetch YouTube transcripts and browse YouTube search results, channels and playlists through the getyoutubetranscript.com API | [Source](https://github.com/tubeagentkit/youtube-transcript-skills) | [@tubeagentkit](https://github.com/tubeagentkit) |
 | **bulkpublish-ai-toolkit** | Official BulkPublish skills (using-bulkpublish, schedule-post, get-analytics, manage-inbox, and more) for drafting, scheduling, cross-posting, and measuring social posts on 15 platforms through the BulkPublish MCP server | [Source](https://github.com/azeemkafridi/bulkpublish-ai-toolkit) | [@azeemkafridi](https://github.com/azeemkafridi) |
 | **imagera** | 37 skills for generating and editing images, video, voice and music through Imagera's remote MCP server (OAuth): product listing sets, ad variations, character IDs, storyboards to shots and more; paid service | [Source](https://github.com/alexadams6ix/imagera-skills) | [@alexadams6ix](https://github.com/alexadams6ix) |
+| **framezero** | Vertical app promo videos (TikTok, Reels, Shorts) from deterministic HTML scenes: stills-first review loop, code-generated synced soundtrack, 1080p/4K60 render with Playwright and ffmpeg | [Source](https://github.com/matheusvibecoder-vibecodas/framezero/tree/main/skills/framezero) | [@matheusvibecoder-vibecodas](https://github.com/matheusvibecoder-vibecodas) |
 ---
 
 ## 🤝 Collaboration & Project Management
