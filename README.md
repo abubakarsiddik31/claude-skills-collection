@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**324 skills** across **13 categories**:
+**325 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -34,7 +34,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 💼 Career & Job Search | 7 |
 | 🎥 Media & Content | 13 |
 | 🔬 Scientific & Research Tools | 6 |
-| 📊 Data & Analysis | 10 |
+| 📊 Data & Analysis | 11 |
 | 📄 Document Skills | 5 |
 
 ---
@@ -263,6 +263,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **finance** | Official Anthropic plugin for journal entries, reconciliation, variance analysis, financial statements, close management, and SOX testing | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/finance) | [@anthropics](https://github.com/anthropics) |
 | **fxmacrodata** | Official macro releases, central bank decisions, release calendars and FX rates for 22 currencies through the FXMacroData MCP server, with publication times and source links; USD data works without an API key | [Source](https://github.com/fxmacrodata/claude-plugin-fxmacrodata/tree/main/skills/fxmacrodata) | [@fxmacrodata](https://github.com/fxmacrodata) |
 | **chord-charts** | Draw candlestick price charts (SVG) with volume for EVM and Solana tokens from Chord's DEX trade data, with no API key | [Source](https://github.com/tuantqse90/moltnode-mcp/tree/main/skills/chord-charts) | [@tuantqse90](https://github.com/tuantqse90) |
+| **datacircle** | Find the best GTM APIs. Download every plan on Datacircle as one file. Give your AI our skill file, datacircle.dev/SKILL.md, to query the file. | [Source](https://github.com/waynehamadi/datacircle/tree/main/skills/datacircle) | [@waynehamadi](https://github.com/waynehamadi) |
 
 ---
 
