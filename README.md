@@ -19,11 +19,11 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**321 skills** across **13 categories**:
+**322 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
-| 💻 Development & Code Tools | 116 |
+| 💻 Development & Code Tools | 117 |
 | 📣 Marketing & SEO | 28 |
 | 📝 Writing & Research | 24 |
 | 🤝 Collaboration & Project Management | 25 |
@@ -246,6 +246,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **datadog-agent-skills** | Official Datadog skills for APM, logs, monitors, RUM, agent installs, cloud integrations, and security | [Source](https://github.com/datadog-labs/agent-skills) | [@datadog-labs](https://github.com/datadog-labs) |
 | **skillkeel-starter** | Eight repo-chore skills (commit-message, pr-description, changelog, readme-refresh, claude-md-init, dependency-audit, secret-audit, test-gap-finder), each shipped with an eval fixture, graders and the transcript of a real run, rerun on every Claude Code release; the same plugin carries the guard-bash and secret-scan hooks. MIT | [Source](https://github.com/skillkeel/skillkeel-starter/tree/main/skills) | [@skillkeel](https://github.com/skillkeel) |
 | **since-cutoff** | Finds which APIs of a Python project's pinned dependencies changed after the model's training cutoff, measures which of them the model actually gets wrong using a type checker, and writes short AGENTS.md/CLAUDE.md notes kept only if their example type-checks. Runs the `since-cutoff` PyPI CLI; `scan` needs no model calls or API key | [Source](https://github.com/MohammadHijjawi97/since-cutoff/tree/main/skills/since-cutoff) | [@MohammadHijjawi97](https://github.com/MohammadHijjawi97) |
+| **Bestax** | Seven skills for building React apps with Bestax and Bulma v1: layouts, forms, icons, theming, custom components, migration and CSS size | [Source](https://github.com/allxsmith/bestax/tree/main/skills) | [@allxsmith](https://github.com/allxsmith) |
 ---
 
 ## 📊 Data & Analysis
