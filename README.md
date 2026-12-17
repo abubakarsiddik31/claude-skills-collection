@@ -423,6 +423,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **email-marketing-bible** | Data-backed email marketing skill: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send-safety gates, compliance, and 19 industry playbooks | [Source](https://github.com/CosmoBlk/email-marketing-bible) | [@CosmoBlk](https://github.com/CosmoBlk) |
 | **adlicio-mcp** | Customer research from public comments and reviews (Reddit, Amazon, YouTube, TikTok, Trustpilot and more) through the Adlicio MCP server, sorted into pain points, objections and ad angles with linked quotes. Needs an Adlicio account | [Source](https://github.com/daniel-ddtech/commentscraper-cli/tree/main/skills/adlicio-mcp) | [@daniel-ddtech](https://github.com/daniel-ddtech) |
 | **llms-txt** | Generate and maintain llms.txt and optional llms-full.txt for a website | [Source](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/llms-txt) | [@akii-technologies-ltd](https://github.com/akii-technologies-ltd) |
+| **maps-harvest-leads** | Build local business lead lists from Google Maps with the Maps Harvest API: search, filter, download the CSV, summarise it. Needs a Maps Harvest API key | [Source](https://github.com/OMD-Growth/maps-harvest-kit/tree/main/skills/maps-harvest-leads) | [@OMD-Growth](https://github.com/OMD-Growth) |
 
 ---
 
