@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**335 skills** across **13 categories**:
+**336 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -34,7 +34,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 💼 Career & Job Search | 7 |
 | 🎥 Media & Content | 16 |
 | 🔬 Scientific & Research Tools | 6 |
-| 📊 Data & Analysis | 13 |
+| 📊 Data & Analysis | 14 |
 | 📄 Document Skills | 5 |
 
 ---
@@ -266,6 +266,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **datacircle** | Find the best GTM APIs. Download every plan on Datacircle as one file. Give your AI our skill file, datacircle.dev/SKILL.md, to query the file. | [Source](https://github.com/waynehamadi/datacircle/tree/main/skills/datacircle) | [@waynehamadi](https://github.com/waynehamadi) |
 | **0xArchive Backtest** | Turns trading ideas or Pine Script into Python strategies, then backtests them on Hyperliquid perpetuals | [Source](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) | [@0xArchiveIO](https://github.com/0xArchiveIO) |
 | **chordsi** | 64 skills for crypto and market data through the Chord API: token safety checks, holders, charts, smart money, wallet PnL, approval, signature and scam checks, market calendar and odds, DeFi yields, and swaps prepared as unsigned transactions that the user's own wallet signs. Also a Claude Code plugin marketplace (one plugin per category). Free monthly allowance, then paid per call; trade skills are free. MIT | [Source](https://github.com/tuantqse90/chordsi) | [@tuantqse90](https://github.com/tuantqse90) |
+| **setsuzei** | Japanese income tax and resident tax estimates for tax year 2026: furusato nozei limit, iDeCo, Small Business Mutual Aid, blue-return deduction, medical expense and life insurance deductions, and which line of the final tax return each amount goes on. Japanese and English skills; numbers come from a zero-dependency MCP server / CLI (npm `setsuzei`), not the model. MIT | [Source](https://github.com/ozko00/setsuzei/tree/main/skills) | [@ozko00](https://github.com/ozko00) |
 
 ---
 
