@@ -311,6 +311,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **doc-coauthoring** | Official Anthropic workflow for co-authoring docs, proposals, and specs by transferring context, refining, and testing with fresh readers | [Source](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) | [@anthropics](https://github.com/anthropics) |
 | **SearchPlus** | Deep web research through refutation searches and primary-source checks, with unverified points labeled | [Source](https://github.com/Explor3Universe/SearchPlus) | [@Explor3Universe](https://github.com/Explor3Universe) |
 | **proposal-writer** | Turn a client brief, call notes, or an email thread into a one-page proposal with scope, price options, timeline, and exclusions | [Source](https://github.com/aemt200-ux/proposal-writer) | [@aemt200-ux](https://github.com/aemt200-ux) |
+| **humanize** | Rewrites or reviews AI-sounding text in English, Spanish and Simplified Chinese, with its own pattern list and checker rules for each language, and adds no facts the writer didn't supply; based on Wikipedia's "Signs of AI writing" | [Source](https://github.com/nudarofficial/humanize) | [@nudarofficial](https://github.com/nudarofficial) |
 
 ---
 
