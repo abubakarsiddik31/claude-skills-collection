@@ -19,22 +19,22 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**320 skills** across **13 categories**:
+**335 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
-| 💻 Development & Code Tools | 115 |
-| 📣 Marketing & SEO | 28 |
-| 📝 Writing & Research | 24 |
+| 💻 Development & Code Tools | 117 |
+| 📣 Marketing & SEO | 30 |
+| 📝 Writing & Research | 25 |
 | 🤝 Collaboration & Project Management | 25 |
-| ⚙️ Utility & Automation | 41 |
-| 🔐 Security & Testing | 17 |
+| ⚙️ Utility & Automation | 42 |
+| 🔐 Security & Testing | 18 |
 | 📚 Learning & Knowledge | 16 |
 | 🎨 Creative & Design | 15 |
 | 💼 Career & Job Search | 7 |
-| 🎥 Media & Content | 12 |
+| 🎥 Media & Content | 16 |
 | 🔬 Scientific & Research Tools | 6 |
-| 📊 Data & Analysis | 9 |
+| 📊 Data & Analysis | 13 |
 | 📄 Document Skills | 5 |
 
 ---
@@ -245,6 +245,8 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **redis-agent-skills** | Official Redis collection of agent skills for building with Redis | [Source](https://github.com/redis/agent-skills) | [@redis](https://github.com/redis) |
 | **datadog-agent-skills** | Official Datadog skills for APM, logs, monitors, RUM, agent installs, cloud integrations, and security | [Source](https://github.com/datadog-labs/agent-skills) | [@datadog-labs](https://github.com/datadog-labs) |
 | **skillkeel-starter** | Eight repo-chore skills (commit-message, pr-description, changelog, readme-refresh, claude-md-init, dependency-audit, secret-audit, test-gap-finder), each shipped with an eval fixture, graders and the transcript of a real run, rerun on every Claude Code release; the same plugin carries the guard-bash and secret-scan hooks. MIT | [Source](https://github.com/skillkeel/skillkeel-starter/tree/main/skills) | [@skillkeel](https://github.com/skillkeel) |
+| **since-cutoff** | Finds which APIs of a Python project's pinned dependencies changed after the model's training cutoff, measures which of them the model actually gets wrong using a type checker, and writes short AGENTS.md/CLAUDE.md notes kept only if their example type-checks. Runs the `since-cutoff` PyPI CLI; `scan` needs no model calls or API key | [Source](https://github.com/MohammadHijjawi97/since-cutoff/tree/main/skills/since-cutoff) | [@MohammadHijjawi97](https://github.com/MohammadHijjawi97) |
+| **Bestax** | Seven skills for building React apps with Bestax and Bulma v1: layouts, forms, icons, theming, custom components, migration and CSS size | [Source](https://github.com/allxsmith/bestax/tree/main/skills) | [@allxsmith](https://github.com/allxsmith) |
 ---
 
 ## 📊 Data & Analysis
@@ -260,6 +262,10 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **data** | Official Anthropic plugin for exploring data, writing SQL, statistical analysis, validation, and building dashboards and visualizations | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/data) | [@anthropics](https://github.com/anthropics) |
 | **finance** | Official Anthropic plugin for journal entries, reconciliation, variance analysis, financial statements, close management, and SOX testing | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/finance) | [@anthropics](https://github.com/anthropics) |
 | **fxmacrodata** | Official macro releases, central bank decisions, release calendars and FX rates for 22 currencies through the FXMacroData MCP server, with publication times and source links; USD data works without an API key | [Source](https://github.com/fxmacrodata/claude-plugin-fxmacrodata/tree/main/skills/fxmacrodata) | [@fxmacrodata](https://github.com/fxmacrodata) |
+| **chord-charts** | Draw candlestick price charts (SVG) with volume for EVM and Solana tokens from Chord's DEX trade data, with no API key | [Source](https://github.com/tuantqse90/moltnode-mcp/tree/main/skills/chord-charts) | [@tuantqse90](https://github.com/tuantqse90) |
+| **datacircle** | Find the best GTM APIs. Download every plan on Datacircle as one file. Give your AI our skill file, datacircle.dev/SKILL.md, to query the file. | [Source](https://github.com/waynehamadi/datacircle/tree/main/skills/datacircle) | [@waynehamadi](https://github.com/waynehamadi) |
+| **0xArchive Backtest** | Turns trading ideas or Pine Script into Python strategies, then backtests them on Hyperliquid perpetuals | [Source](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) | [@0xArchiveIO](https://github.com/0xArchiveIO) |
+| **chordsi** | 64 skills for crypto and market data through the Chord API: token safety checks, holders, charts, smart money, wallet PnL, approval, signature and scam checks, market calendar and odds, DeFi yields, and swaps prepared as unsigned transactions that the user's own wallet signs. Also a Claude Code plugin marketplace (one plugin per category). Free monthly allowance, then paid per call; trade skills are free. MIT | [Source](https://github.com/tuantqse90/chordsi) | [@tuantqse90](https://github.com/tuantqse90) |
 
 ---
 
@@ -304,7 +310,8 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **no-ai-slop** | Edits drafts into sharper, more human writing while preserving the writer's personal voice, removing 20+ patterns of AI slop | [Source](https://github.com/petergyang/no-ai-slop/tree/main/skills/no-ai-slop) | [@petergyang](https://github.com/petergyang) |
 | **doc-coauthoring** | Official Anthropic workflow for co-authoring docs, proposals, and specs by transferring context, refining, and testing with fresh readers | [Source](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) | [@anthropics](https://github.com/anthropics) |
 | **SearchPlus** | Deep web research through refutation searches and primary-source checks, with unverified points labeled | [Source](https://github.com/Explor3Universe/SearchPlus) | [@Explor3Universe](https://github.com/Explor3Universe) |
-| **humanize** | Rewrites AI-sounding text in English, Spanish and Simplified Chinese and keeps every fact, number and name; based on Wikipedia's "Signs of AI writing" | [Source](https://github.com/nudarofficial/humanize) | [@nudarofficial](https://github.com/nudarofficial) |
+| **proposal-writer** | Turn a client brief, call notes, or an email thread into a one-page proposal with scope, price options, timeline, and exclusions | [Source](https://github.com/aemt200-ux/proposal-writer) | [@aemt200-ux](https://github.com/aemt200-ux) |
+| **humanize** | Rewrites or reviews AI-sounding text in English, Spanish and Simplified Chinese, with its own pattern list and checker rules for each language, and adds no facts the writer didn't supply; based on Wikipedia's "Signs of AI writing" | [Source](https://github.com/nudarofficial/humanize) | [@nudarofficial](https://github.com/nudarofficial) |
 
 ---
 
@@ -346,6 +353,10 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **socialclaw** | Social media scheduling and publishing for AI agents across X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, and Pinterest via one workspace API key | [Source](https://github.com/ndesv21/socialclaw) | [@ndesv21](https://github.com/ndesv21) |
 | **i-hate-editing** | Local talking-head cuts via whisper.cpp + ffmpeg + craft rules (model never watches the pixels) | [Source](https://github.com/ranahaani/i-hate-editing) | [@ranahaani](https://github.com/ranahaani) |
 | **youtube-transcript (getyoutubetranscript)** | Fetch YouTube transcripts and browse YouTube search results, channels and playlists through the getyoutubetranscript.com API | [Source](https://github.com/tubeagentkit/youtube-transcript-skills) | [@tubeagentkit](https://github.com/tubeagentkit) |
+| **bulkpublish-ai-toolkit** | Official BulkPublish skills (using-bulkpublish, schedule-post, get-analytics, manage-inbox, and more) for drafting, scheduling, cross-posting, and measuring social posts on 15 platforms through the BulkPublish MCP server | [Source](https://github.com/azeemkafridi/bulkpublish-ai-toolkit) | [@azeemkafridi](https://github.com/azeemkafridi) |
+| **imagera** | 37 skills for generating and editing images, video, voice and music through Imagera's remote MCP server (OAuth): product listing sets, ad variations, character IDs, storyboards to shots and more; paid service | [Source](https://github.com/alexadams6ix/imagera-skills) | [@alexadams6ix](https://github.com/alexadams6ix) |
+| **framezero** | Vertical app promo videos (TikTok, Reels, Shorts) from deterministic HTML scenes: stills-first review loop, code-generated synced soundtrack, 1080p/4K60 render with Playwright and ffmpeg | [Source](https://github.com/matheusvibecoder-vibecodas/framezero/tree/main/skills/framezero) | [@matheusvibecoder-vibecodas](https://github.com/matheusvibecoder-vibecodas) |
+| **motion-skills** | Installable skill packs for motion graphics and video: kinetic typography, explainers, data animation, lower thirds and web animation (MIT) | [Source](https://github.com/iart-ai/motion-skills) | [@iart-ai](https://github.com/iart-ai) |
 ---
 
 ## 🤝 Collaboration & Project Management
@@ -411,6 +422,8 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **hook-audit** | Audit Meta video ad hooks by hook rate and hold rate and write a hook test plan | [Source](https://github.com/litvinas/meta-ads-creative-skills/tree/main/skills/hook-audit) | [@litvinas](https://github.com/litvinas) |
 | **competitor-ad-teardown** | Break down what a competitor runs, scales and tests on Meta ads and turn it into original creative briefs | [Source](https://github.com/litvinas/meta-ads-creative-skills/tree/main/skills/competitor-ad-teardown) | [@litvinas](https://github.com/litvinas) |
 | **email-marketing-bible** | Data-backed email marketing skill: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send-safety gates, compliance, and 19 industry playbooks | [Source](https://github.com/CosmoBlk/email-marketing-bible) | [@CosmoBlk](https://github.com/CosmoBlk) |
+| **adlicio-mcp** | Customer research from public comments and reviews (Reddit, Amazon, YouTube, TikTok, Trustpilot and more) through the Adlicio MCP server, sorted into pain points, objections and ad angles with linked quotes. Needs an Adlicio account | [Source](https://github.com/daniel-ddtech/commentscraper-cli/tree/main/skills/adlicio-mcp) | [@daniel-ddtech](https://github.com/daniel-ddtech) |
+| **llms-txt** | Generate and maintain llms.txt and optional llms-full.txt for a website | [Source](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/llms-txt) | [@akii-technologies-ltd](https://github.com/akii-technologies-ltd) |
 
 ---
 
@@ -449,6 +462,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **security-hardening** | Portable defensive security workflow covering secure design and review, OWASP, MCP security, prompt injection, incident response, and hardening | [Source](https://github.com/imnotStealthy/security-hardening) | [@imnotStealthy](https://github.com/imnotStealthy) |
 | **gha-security-review** | Sentry team skill that audits GitHub Actions workflows for exploitable vulnerabilities | [Source](https://github.com/getsentry/skills/tree/main/skills/gha-security-review) | [@getsentry](https://github.com/getsentry) |
 | **skill-scanner** | Sentry team skill that scans agent skills for security issues before you install them | [Source](https://github.com/getsentry/skills/tree/main/skills/skill-scanner) | [@getsentry](https://github.com/getsentry) |
+| **mcp-tool-guard** | Offline zero-dependency security scanner, SARIF GitHub Action, and Agent Skill that audits MCP server configs and tool schemas for unpinned runners, leaked credentials, prompt injection, and SHA-256 description drift | [Source](https://github.com/khoap1220-hue/mcp-tool-guard) | [@khoap1220-hue](https://github.com/khoap1220-hue) |
 
 ---
 
@@ -497,6 +511,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **legal** | Official Anthropic plugin for contract review, NDA triage, compliance checks, legal risk assessment, and meeting briefings | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/legal) | [@anthropics](https://github.com/anthropics) |
 | **enterprise-search** | Official Anthropic plugin for searching across company tools and synthesizing knowledge into digests | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/enterprise-search) | [@anthropics](https://github.com/anthropics) |
 | **small-business** | Official Anthropic plugin for small-business operations: invoicing, cash flow, payroll prep, proposals, lead follow-up, and tax organization | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business) | [@anthropics](https://github.com/anthropics) |
+| **brewpage-publish** | Publish generated HTML, Markdown, files or a static site to BrewPage and get a public HTTPS link back; no signup or API key; you set how long a page stays | [Source](https://github.com/kochetkov-ma/brewpage-publish-plugins/tree/main/agent-plugin/skills/brewpage-publish) | [@kochetkov-ma](https://github.com/kochetkov-ma) |
 ---
 
 ## Getting Started
