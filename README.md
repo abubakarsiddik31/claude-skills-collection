@@ -511,6 +511,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **enterprise-search** | Official Anthropic plugin for searching across company tools and synthesizing knowledge into digests | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/enterprise-search) | [@anthropics](https://github.com/anthropics) |
 | **small-business** | Official Anthropic plugin for small-business operations: invoicing, cash flow, payroll prep, proposals, lead follow-up, and tax organization | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/small-business) | [@anthropics](https://github.com/anthropics) |
 | **brewpage-publish** | Publish generated HTML, Markdown, files or a static site to BrewPage and get a public HTTPS link back; no signup or API key; you set how long a page stays | [Source](https://github.com/kochetkov-ma/brewpage-publish-plugins/tree/main/agent-plugin/skills/brewpage-publish) | [@kochetkov-ma](https://github.com/kochetkov-ma) |
+| **cublet** | Diagnose macOS disk usage and System Data growth, reclaim verified rebuildable caches, and inspect APFS purgeable space via local MCP | [Source](https://github.com/Undertone0809/Cublet/tree/main/skills/cublet) | [@Undertone0809](https://github.com/Undertone0809) |
 ---
 
 ## Getting Started
