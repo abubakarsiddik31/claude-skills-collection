@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**335 skills** across **13 categories**:
+**336 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -32,7 +32,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 📚 Learning & Knowledge | 16 |
 | 🎨 Creative & Design | 15 |
 | 💼 Career & Job Search | 7 |
-| 🎥 Media & Content | 16 |
+| 🎥 Media & Content | 17 |
 | 🔬 Scientific & Research Tools | 6 |
 | 📊 Data & Analysis | 13 |
 | 📄 Document Skills | 5 |
@@ -356,6 +356,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **imagera** | 37 skills for generating and editing images, video, voice and music through Imagera's remote MCP server (OAuth): product listing sets, ad variations, character IDs, storyboards to shots and more; paid service | [Source](https://github.com/alexadams6ix/imagera-skills) | [@alexadams6ix](https://github.com/alexadams6ix) |
 | **framezero** | Vertical app promo videos (TikTok, Reels, Shorts) from deterministic HTML scenes: stills-first review loop, code-generated synced soundtrack, 1080p/4K60 render with Playwright and ffmpeg | [Source](https://github.com/matheusvibecoder-vibecodas/framezero/tree/main/skills/framezero) | [@matheusvibecoder-vibecodas](https://github.com/matheusvibecoder-vibecodas) |
 | **motion-skills** | Installable skill packs for motion graphics and video: kinetic typography, explainers, data animation, lower thirds and web animation (MIT) | [Source](https://github.com/iart-ai/motion-skills) | [@iart-ai](https://github.com/iart-ai) |
+| **blenderapi-remote-mcp** | Preflight, quote and render Blender `.blend` scenes with Cycles on cloud GPUs through the BlenderAPI remote MCP server, with a hard spend cap per job and SHA-256 verified frames; rendering uses prepaid credit (MIT) | [Source](https://github.com/BlenderAPI/blenderapi-mcp) | [@BlenderAPI](https://github.com/BlenderAPI) |
 ---
 
 ## 🤝 Collaboration & Project Management
