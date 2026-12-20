@@ -19,14 +19,14 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**335 skills** across **13 categories**:
+**336 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
 | 💻 Development & Code Tools | 117 |
 | 📣 Marketing & SEO | 30 |
 | 📝 Writing & Research | 25 |
-| 🤝 Collaboration & Project Management | 25 |
+| 🤝 Collaboration & Project Management | 26 |
 | ⚙️ Utility & Automation | 42 |
 | 🔐 Security & Testing | 18 |
 | 📚 Learning & Knowledge | 16 |
@@ -387,6 +387,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **operations** | Official Anthropic plugin for runbooks, process documentation, change requests, risk assessment, capacity planning, and status reports | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/operations) | [@anthropics](https://github.com/anthropics) |
 | **customer-support** | Official Anthropic plugin for ticket triage, draft responses, escalations, customer research, and knowledge-base articles | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/customer-support) | [@anthropics](https://github.com/anthropics) |
 | **productivity** | Official Anthropic plugin for task management and persistent memory that carries context across sessions | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/productivity) | [@anthropics](https://github.com/anthropics) |
+| **taskade-skills** | Official Taskade skills that use the hosted Taskade MCP server to work with projects, tasks, AI agents and automations, write status reports, and plan, check and publish Taskade Genesis apps. Needs a Taskade account; every plan works | [Source](https://github.com/taskade/skills) | [@taskade](https://github.com/taskade) |
 ---
 
 ## 📣 Marketing & SEO
