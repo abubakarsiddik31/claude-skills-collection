@@ -19,12 +19,12 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**335 skills** across **13 categories**:
+**339 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
 | 💻 Development & Code Tools | 117 |
-| 📣 Marketing & SEO | 30 |
+| 📣 Marketing & SEO | 33 |
 | 📝 Writing & Research | 25 |
 | 🤝 Collaboration & Project Management | 25 |
 | ⚙️ Utility & Automation | 42 |
@@ -34,7 +34,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 💼 Career & Job Search | 7 |
 | 🎥 Media & Content | 16 |
 | 🔬 Scientific & Research Tools | 6 |
-| 📊 Data & Analysis | 13 |
+| 📊 Data & Analysis | 14 |
 | 📄 Document Skills | 5 |
 
 ---
@@ -266,6 +266,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **datacircle** | Find the best GTM APIs. Download every plan on Datacircle as one file. Give your AI our skill file, datacircle.dev/SKILL.md, to query the file. | [Source](https://github.com/waynehamadi/datacircle/tree/main/skills/datacircle) | [@waynehamadi](https://github.com/waynehamadi) |
 | **0xArchive Backtest** | Turns trading ideas or Pine Script into Python strategies, then backtests them on Hyperliquid perpetuals | [Source](https://github.com/0xArchiveIO/0xarchive-quant/tree/main/skills/backtest) | [@0xArchiveIO](https://github.com/0xArchiveIO) |
 | **chordsi** | 64 skills for crypto and market data through the Chord API: token safety checks, holders, charts, smart money, wallet PnL, approval, signature and scam checks, market calendar and odds, DeFi yields, and swaps prepared as unsigned transactions that the user's own wallet signs. Also a Claude Code plugin marketplace (one plugin per category). Free monthly allowance, then paid per call; trade skills are free. MIT | [Source](https://github.com/tuantqse90/chordsi) | [@tuantqse90](https://github.com/tuantqse90) |
+| **firecrawl-alexandria** | Query structured data providers in [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/people) alongside live web Search and Scrape from one skill | [Source](https://github.com/firecrawl/skills/tree/main/skills/core/firecrawl-alexandria) | [@firecrawl](https://github.com/firecrawl) |
 
 ---
 
@@ -423,6 +424,9 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **email-marketing-bible** | Data-backed email marketing skill: automation flows, deliverability triage, copy de-slopping, AI email design, ESP control via MCP with send-safety gates, compliance, and 19 industry playbooks | [Source](https://github.com/CosmoBlk/email-marketing-bible) | [@CosmoBlk](https://github.com/CosmoBlk) |
 | **adlicio-mcp** | Customer research from public comments and reviews (Reddit, Amazon, YouTube, TikTok, Trustpilot and more) through the Adlicio MCP server, sorted into pain points, objections and ad angles with linked quotes. Needs an Adlicio account | [Source](https://github.com/daniel-ddtech/commentscraper-cli/tree/main/skills/adlicio-mcp) | [@daniel-ddtech](https://github.com/daniel-ddtech) |
 | **llms-txt** | Generate and maintain llms.txt and optional llms-full.txt for a website | [Source](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer/tree/v3.0.4/skills/llms-txt) | [@akii-technologies-ltd](https://github.com/akii-technologies-ltd) |
+| **firecrawl-lead-gen** | Find target accounts and people contacts using live web Search, Scrape, and [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/people) data providers | [Source](https://github.com/firecrawl/skills/tree/main/skills/workflows/firecrawl-lead-gen) | [@firecrawl](https://github.com/firecrawl) |
+| **firecrawl-lead-research** | Research prospect companies, hiring signals, and decision-makers using Search, Scrape, and [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/marketing) data providers | [Source](https://github.com/firecrawl/skills/tree/main/skills/workflows/firecrawl-lead-research) | [@firecrawl](https://github.com/firecrawl) |
+| **firecrawl-seo-audit** | Crawl sites, map URLs, inspect on-page metadata, and audit technical SEO issues using Firecrawl and [Firecrawl Alexandria](https://alexandria.firecrawl.dev/categories/marketing) | [Source](https://github.com/firecrawl/skills/tree/main/skills/workflows/firecrawl-seo-audit) | [@firecrawl](https://github.com/firecrawl) |
 
 ---
 
@@ -483,7 +487,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **opentelemetry-skills** | Instrumentation, telemetry-quality, collector, semantic-convention, and OTTL guidance for observable applications | [Source](https://github.com/dash0hq/agent-skills) | [@dash0hq](https://github.com/dash0hq) |
 | **devops-claude-skills** | DevOps workflow skills for Terraform, K8s troubleshooting, AWS cost optimization, and GitOps | [Source](https://github.com/ahmedasmar/devops-claude-skills) | [@ahmedasmar](https://github.com/ahmedasmar) |
 | **aws-well-architected-review** | Reusable playbooks for applying the AWS Well-Architected Framework to architecture reviews and improvement plans | [Source](https://github.com/aws-samples/sample-well-architected-skills-and-steering) | [@aws-samples](https://github.com/aws-samples) |
-| **firecrawl-cli** | Official Firecrawl skill for scraping, crawling, searching, and mapping the web via CLI | [Source](https://github.com/firecrawl/cli) | [@firecrawl](https://github.com/firecrawl) |
+| **firecrawl-cli** | Firecrawl CLI skill for Search, Scrape, Parse, Crawl, Map, Interact, Agent, and Monitor returning clean Markdown or structured data | [Source](https://github.com/firecrawl/cli) | [@firecrawl](https://github.com/firecrawl) |
 | **hermes-tweet** | Native Hermes Agent plugin skill for X monitoring, account research, trend checks, and approval-gated social actions. Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp. | [Source](https://github.com/Xquik-dev/hermes-tweet/blob/master/skills/hermes-tweet/SKILL.md) | [@Xquik-dev](https://github.com/Xquik-dev) |
 | **replicate** | Official Replicate skill for discovering, comparing, and running AI models via API | [Source](https://github.com/replicate/skills) | [@replicate](https://github.com/replicate) |
 | **agentsys** | 36 workflow automation skills for profiling, code review, AI consultation, release management, and drift analysis | [Source](https://github.com/avifenesh/agentsys) | [@avifenesh](https://github.com/avifenesh) |
