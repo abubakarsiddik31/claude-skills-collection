@@ -19,11 +19,11 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**335 skills** across **13 categories**:
+**336 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
-| 💻 Development & Code Tools | 117 |
+| 💻 Development & Code Tools | 118 |
 | 📣 Marketing & SEO | 30 |
 | 📝 Writing & Research | 25 |
 | 🤝 Collaboration & Project Management | 25 |
@@ -247,6 +247,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **skillkeel-starter** | Eight repo-chore skills (commit-message, pr-description, changelog, readme-refresh, claude-md-init, dependency-audit, secret-audit, test-gap-finder), each shipped with an eval fixture, graders and the transcript of a real run, rerun on every Claude Code release; the same plugin carries the guard-bash and secret-scan hooks. MIT | [Source](https://github.com/skillkeel/skillkeel-starter/tree/main/skills) | [@skillkeel](https://github.com/skillkeel) |
 | **since-cutoff** | Finds which APIs of a Python project's pinned dependencies changed after the model's training cutoff, measures which of them the model actually gets wrong using a type checker, and writes short AGENTS.md/CLAUDE.md notes kept only if their example type-checks. Runs the `since-cutoff` PyPI CLI; `scan` needs no model calls or API key | [Source](https://github.com/MohammadHijjawi97/since-cutoff/tree/main/skills/since-cutoff) | [@MohammadHijjawi97](https://github.com/MohammadHijjawi97) |
 | **Bestax** | Seven skills for building React apps with Bestax and Bulma v1: layouts, forms, icons, theming, custom components, migration and CSS size | [Source](https://github.com/allxsmith/bestax/tree/main/skills) | [@allxsmith](https://github.com/allxsmith) |
+| **spiral** | Analyses a code repository and ranks the self-improvement loops worth building, or reports that none is | [Source](https://github.com/krautdawg/spiral-self-improvement-loops/tree/main/plugins/spiral/skills/spiral) | [@krautdawg](https://github.com/krautdawg) |
 ---
 
 ## 📊 Data & Analysis
