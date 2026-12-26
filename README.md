@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**335 skills** across **13 categories**:
+**336 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -33,7 +33,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 🎨 Creative & Design | 15 |
 | 💼 Career & Job Search | 7 |
 | 🎥 Media & Content | 16 |
-| 🔬 Scientific & Research Tools | 6 |
+| 🔬 Scientific & Research Tools | 7 |
 | 📊 Data & Analysis | 13 |
 | 📄 Document Skills | 5 |
 
@@ -275,6 +275,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 |------|-------------|------|--------|
 | **claude-scientific-skills** | 125+ scientific skills for bioinformatics, cheminformatics, clinical research, and machine learning | [Source](https://github.com/K-Dense-AI/claude-scientific-skills) | [@K-Dense-AI](https://github.com/K-Dense-AI) |
 | **materials-simulation-skills** | Agent skills for computational materials science: numerical stability, time-stepping, linear solvers, and simulation validation | [Source](https://github.com/HeshamFS/materials-simulation-skills) | [@HeshamFS](https://github.com/HeshamFS) |
+| **itwalks** | Teaches a small walking robot with hobby servos, drawn by Claude, to walk in a MuJoCo simulation, tests it in 100 varied worlds, and writes a 3D page and an Arduino, ESP32 or Pico program (simulation only, none built yet) | [Source](https://github.com/abdumutalipabay0/itwalks/tree/main/skills/itwalks) | [@abdumutalipabay0](https://github.com/abdumutalipabay0) |
 | **extract-from-pdfs** | Extract structured data from scientific PDFs using Claude's vision with external validation against GBIF/WFO databases | [Source](https://github.com/brunoasm/my_claude_skills) | [@brunoasm](https://github.com/brunoasm) |
 | **phylo-from-buscos** | Phylogenomic workflows from genome assemblies using BUSCO single-copy orthologs | [Source](https://github.com/brunoasm/my_claude_skills) | [@brunoasm](https://github.com/brunoasm) |
 | **claude-mountaineering-skills** | Mountain route research aggregating 10+ sources including weather, avalanche forecasts, and hazard analysis | [Source](https://github.com/dreamiurg/claude-mountaineering-skills) | [@dreamiurg](https://github.com/dreamiurg) |
