@@ -19,13 +19,13 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**335 skills** across **13 categories**:
+**336 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
 | 💻 Development & Code Tools | 117 |
 | 📣 Marketing & SEO | 30 |
-| 📝 Writing & Research | 25 |
+| 📝 Writing & Research | 26 |
 | 🤝 Collaboration & Project Management | 25 |
 | ⚙️ Utility & Automation | 42 |
 | 🔐 Security & Testing | 18 |
@@ -311,6 +311,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **doc-coauthoring** | Official Anthropic workflow for co-authoring docs, proposals, and specs by transferring context, refining, and testing with fresh readers | [Source](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) | [@anthropics](https://github.com/anthropics) |
 | **SearchPlus** | Deep web research through refutation searches and primary-source checks, with unverified points labeled | [Source](https://github.com/Explor3Universe/SearchPlus) | [@Explor3Universe](https://github.com/Explor3Universe) |
 | **proposal-writer** | Turn a client brief, call notes, or an email thread into a one-page proposal with scope, price options, timeline, and exclusions | [Source](https://github.com/aemt200-ux/proposal-writer) | [@aemt200-ux](https://github.com/aemt200-ux) |
+| **owner-statement-agent** | Drafts a plain-language owner update from one closed property management statement or month-end export, checks the stated totals, stops when they do not tie out, and never sends anything | [Source](https://github.com/Sokage-AI/owner-statement-agent) | [@Sokage-AI](https://github.com/Sokage-AI) |
 
 ---
 
