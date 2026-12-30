@@ -437,7 +437,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **Resume-Builder** | AI-powered resume and cover letter generator with dual ATS + HR scoring for any profession | [Source](https://github.com/jananthan30/Resume-Builder) | [@jananthan30](https://github.com/jananthan30) |
 | **ResumeSkills** | Resume optimization, ATS scoring, interview prep, and strategic job search skills collection | [Source](https://github.com/Paramchoudhary/ResumeSkills) | [@Paramchoudhary](https://github.com/Paramchoudhary) |
 | **human-resources** | Official Anthropic plugin for offer drafting, interview prep, onboarding, performance reviews, compensation analysis, and recruiting pipelines | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources) | [@anthropics](https://github.com/anthropics) |
-| **The Jobs API** | Find openings by location and employment type, compare advertised pay and flag newly seen jobs | [Source](https://github.com/thejobsapi/skills) | [@thejobsapi](https://github.com/thejobsapi) |
+| **The [Jobs API](https://thejobsapi.com)** | Find openings by location and employment type, compare advertised pay and flag newly seen jobs | [Source](https://github.com/thejobsapi/skills) | [@thejobsapi](https://github.com/thejobsapi) |
 
 ---
 
