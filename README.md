@@ -19,7 +19,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 
 ## 📈 Overview
 
-**335 skills** across **13 categories**:
+**336 skills** across **13 categories**:
 
 | Category | Skills |
 |----------|--------|
@@ -31,7 +31,7 @@ If you use skills across more than one coding agent, [Skill Manager](https://abu
 | 🔐 Security & Testing | 18 |
 | 📚 Learning & Knowledge | 16 |
 | 🎨 Creative & Design | 15 |
-| 💼 Career & Job Search | 7 |
+| 💼 Career & Job Search | 8 |
 | 🎥 Media & Content | 16 |
 | 🔬 Scientific & Research Tools | 6 |
 | 📊 Data & Analysis | 13 |
@@ -437,6 +437,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **Resume-Builder** | AI-powered resume and cover letter generator with dual ATS + HR scoring for any profession | [Source](https://github.com/jananthan30/Resume-Builder) | [@jananthan30](https://github.com/jananthan30) |
 | **ResumeSkills** | Resume optimization, ATS scoring, interview prep, and strategic job search skills collection | [Source](https://github.com/Paramchoudhary/ResumeSkills) | [@Paramchoudhary](https://github.com/Paramchoudhary) |
 | **human-resources** | Official Anthropic plugin for offer drafting, interview prep, onboarding, performance reviews, compensation analysis, and recruiting pipelines | [Source](https://github.com/anthropics/knowledge-work-plugins/tree/main/human-resources) | [@anthropics](https://github.com/anthropics) |
+| **The Jobs API** | Find openings by location and employment type, compare advertised pay and flag newly seen jobs | [Source](https://github.com/thejobsapi/skills) | [@thejobsapi](https://github.com/thejobsapi) |
 
 ---
 
