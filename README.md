@@ -334,6 +334,8 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **teach** | Learn a concept over multiple sessions using the current directory as a stateful workspace with glossary, missions, and resources | [Source](https://github.com/mattpocock/skills/tree/main/skills/productivity/teach) | [@mattpocock](https://github.com/mattpocock) |
 | **teaching-skills** | University teaching-lifecycle suite for professors: course design, lessons, assessment, grading, and reflection (15 skills) | [Source](https://github.com/YujxZJCN/teaching-skills) | [@YujxZJCN](https://github.com/YujxZJCN) |
 | **academy-guide** | Official Anthropic skill that recommends matching Claude Academy courses and tutorials when users ask how to use Claude | [Source](https://github.com/anthropics/skills/tree/main/skills/academy-guide) | [@anthropics](https://github.com/anthropics) |
+| **check-pet-peptide-seller** | Check a shop selling peptides for dogs, cats or horses against seven facts | [Source](https://github.com/PeptidesFor/pet-peptide-check/tree/main/plugins/pet-peptide-check/skills/check-pet-peptide-seller) | [@PeptidesFor](https://github.com/PeptidesFor) |
+| **prepare-pet-peptide-vet-visit** | Write a one-page note for the vet before asking about a peptide | [Source](https://github.com/PeptidesFor/pet-peptide-check/tree/main/plugins/pet-peptide-check/skills/prepare-pet-peptide-vet-visit) | [@PeptidesFor](https://github.com/PeptidesFor) |
 ---
 
 ## 🎥 Media & Content
