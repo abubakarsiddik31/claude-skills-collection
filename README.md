@@ -356,6 +356,7 @@ Official Skills are created by Anthropic and auto-invoked when needed. You can a
 | **imagera** | 37 skills for generating and editing images, video, voice and music through Imagera's remote MCP server (OAuth): product listing sets, ad variations, character IDs, storyboards to shots and more; paid service | [Source](https://github.com/alexadams6ix/imagera-skills) | [@alexadams6ix](https://github.com/alexadams6ix) |
 | **framezero** | Vertical app promo videos (TikTok, Reels, Shorts) from deterministic HTML scenes: stills-first review loop, code-generated synced soundtrack, 1080p/4K60 render with Playwright and ffmpeg | [Source](https://github.com/matheusvibecoder-vibecodas/framezero/tree/main/skills/framezero) | [@matheusvibecoder-vibecodas](https://github.com/matheusvibecoder-vibecodas) |
 | **motion-skills** | Installable skill packs for motion graphics and video: kinetic typography, explainers, data animation, lower thirds and web animation (MIT) | [Source](https://github.com/iart-ai/motion-skills) | [@iart-ai](https://github.com/iart-ai) |
+| **launch-film** | Make a 15 to 40 second launch film from a website, with its real logo, colors, fonts and screens, set to music | [Source](https://github.com/MakersMCP/launch-film/tree/main/skills/launch-film) | [@MakersMCP](https://github.com/MakersMCP) |
 ---
 
 ## 🤝 Collaboration & Project Management
